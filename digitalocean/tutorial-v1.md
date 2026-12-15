@@ -163,7 +163,7 @@ Once the Okteto CLI is installed, you are ready to put the Hello World applicati
 
 ## Step 4: Put the Hello World Application in Development Mode
 
-Okteto swaps applications running in Kubernetes by a development environment. To do that, Okteto uses the information provided by the [Okteto Manifest](https://okteto.com/docs/reference/manifest/index.html). This file declares the Kubernetes Deployment to be swapped by the development environment, the docker image used as your development runtime, the working directory where local changes are synchronized, etc. 
+Okteto swaps applications running in Kubernetes by a development environment. To do that, Okteto uses the information provided by the [Okteto Manifest](https://www.okteto.com/docs/reference/okteto-manifest/). This file declares the Kubernetes Deployment to be swapped by the development environment, the docker image used as your development runtime, the working directory where local changes are synchronized, etc. 
 
 Edit a new file with your favourite IDE, for example with *nano*:
 
@@ -198,7 +198,7 @@ okteto>
 The `okteto up` swaps the Hello World application by a development environment, which means:
 
 - The Hello World application container is updated with the docker image `okteto/golang:1`. This image contains the required dev tools to build, test, debug and run the Hello World application.
-- A [file synchronization service](https://okteto.com/docs/reference/file-synchronization/index.html) is created to keep your changes up-to-date between your local filesystem and your application pods.
+- A [file synchronization service](https://www.okteto.com/docs/application-environments/develop/#file-sync) is created to keep your changes up-to-date between your local filesystem and your application pods.
 - A remote shell is started in your development environment. Build, test and run your application as if you were in your local machine.
 - Whatever process you run in the remote shell will get the same incomming traffic, the same environment variables, volumes or secrets than the original Hello Work application pods, giving you a production-like development environment 💥. 
 

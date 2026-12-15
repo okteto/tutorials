@@ -314,7 +314,7 @@ Once the Okteto CLI is installed, you are ready to put the "Hello World" applica
 
 ## Step 4 — Putting the Hello World Application in Development Mode
 
-Now, the Okteto CLI will swap the application running on a Kubernetes cluster with the code you have in your machine. To do so, Okteto uses the information provided from an [Okteto manifest](https://okteto.com/docs/reference/manifest/index.html) file. This file declares the Kubernetes deployment object that will swap with your local code.
+Now, the Okteto CLI will swap the application running on a Kubernetes cluster with the code you have in your machine. To do so, Okteto uses the information provided from an [Okteto manifest](https://www.okteto.com/docs/reference/okteto-manifest/) file. This file declares the Kubernetes deployment object that will swap with your local code.
 
 Create a new file called `okteto.yaml` with your favorite IDE or text editor.
 
@@ -353,7 +353,7 @@ The `okteto up` command swaps the "Hello World" application into a development e
 <!--This is such a fantastic breakdown! Use this as a model for your other expansions.-->
 * The Hello World application container is updated with the docker image `okteto/golang:1`. This image contains the required dev tools to build, test, debug, and run the "Hello World" application.
 
-* A [file synchronization service](https://okteto.com/docs/reference/file-synchronization/index.html) is created to keep your changes up-to-date between your local filesystem and your application pods.
+* A [file synchronization service](https://www.okteto.com/docs/application-environments/develop/#file-sync) is created to keep your changes up-to-date between your local filesystem and your application pods.
 
 * A remote shell starts in your development environment. Now you can build, test, and run your application as if you were in your local machine.
 

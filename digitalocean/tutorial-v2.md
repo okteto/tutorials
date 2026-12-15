@@ -180,7 +180,7 @@ Once the Okteto CLI is installed, you are ready to put the "Hello World" applica
 
 ## Step 4: Put the Hello World Application in Development Mode
 
-Now, Okteto will swap the application running on a Kubernetes cluster with the code you have in your machine. To so, Okteto uses the information provided from an [Okteto manifest](https://okteto.com/docs/reference/manifest/index.html) file. This file declares the Kubernetes deployment object that will swap with your local code. 
+Now, Okteto will swap the application running on a Kubernetes cluster with the code you have in your machine. To so, Okteto uses the information provided from an [Okteto manifest](https://www.okteto.com/docs/reference/okteto-manifest/) file. This file declares the Kubernetes deployment object that will swap with your local code. 
 
 Create a new file `okteto.yaml` with your favorite IDE or text editor. For instance, using *nano* like this:
 
@@ -215,7 +215,7 @@ okteto>
 The `okteto up` command swaps the "Hello World" application by a development environment, which means:
 
 - The Hello World application container is updated with the docker image `okteto/golang:1`. This image contains the required dev tools to build, test, debug, and run the "Hello World" application.
-- A [file synchronization service](https://okteto.com/docs/reference/file-synchronization/index.html) is created to keep your changes up-to-date between your local filesystem and your application pods.
+- A [file synchronization service](https://www.okteto.com/docs/application-environments/develop/#file-sync) is created to keep your changes up-to-date between your local filesystem and your application pods.
 - A remote shell starts in your development environment. Build, test, and run your application as if you were in your local machine.
 - Whatever process you run in the remote shell will get the same incoming traffic, the same environment variables, volumes, or secrets than the original "Hello World" application pods–giving you a production-like development environment 💥. 
 
